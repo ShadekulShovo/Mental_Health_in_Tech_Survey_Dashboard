@@ -32,7 +32,7 @@ age_range = st.sidebar.slider(
     "Select Age Range",
     min_value=min_age,
     max_value=max_age,
-    value=(min_age, max_value)
+    value=(min_age, max_age)
 )
 
 # Gender Group Filter
